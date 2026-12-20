@@ -1,0 +1,13 @@
+{
+  "name": "Zanaat Kafe",
+  "slug": "zanaat-kafe",
+  "description": "Kahve dükkanları, fırınlar ve restoranlar için sıcak fotoğraflı menü ve konum sitesi.",
+  "logoUrl": "",
+  "primaryColorHex": "#78350F",
+  "accentColorHex": "#D97706",
+  "backgroundColorHex": "#FFFBF5",
+  "fontFamily": "Plus Jakarta Sans",
+  "customDomain": "",
+  "blockCount": 4,
+  "blocksJsonPreview": "[{\"id\":\"blk_0_d26b60\",\"type\":\"HERO\",\"title\":\"Her Sabah Taze Kavrulmuş Kahve\",\"subtitle\":\"Tek kökenli çekirdekler, ekşi mayalı fırın ürünleri ve mahallenin en sıcak buluşma noktası.\",\"body\":\"\",\"ctaText\":\"Menüyü Gör\",\"ctaUrl\":\"#menu\",\"bgColorHex\":\"#FFFBF5\",\"textColorHex\":\"#291D16\",\"imageKey\":\"cafe\",\"imageUrl\":\"\",\"imageFit\":\"AUTO\",\"items\":[],\"visible\":true,\"orderIndex\":0},{\"id\":\"blk_1_a97e44\",\"type\":\"FEATURES\",\"title\":\"Günün Favorileri\",\"subtitle\":\"\",\"body\":\"\",\"ctaText\":\"\",\"ctaUrl\":\"\",\"bgColorHex\":\"#FEF3E2\",\"textColorHex\":\"#451A03\",\"imageKey\":\"\",\"imageUrl\":\"\",\"imageFit\":\"AUTO\",\"items\":[\"Cortado & Flat White|Etiyopya Yirgacheffe kavrumu — ₺115\",\"Tereyağlı Kruvasan|Taş fırında günlük katmer — ₺130\",\"V60 Pour Over|Soğuk veya sıcak demleme — ₺140\"],\"visible\":true,\"orderIndex\":1},{\"id\":\"blk_2_5baa0a\",\"type\":\"TESTIMONIALS\",\"title\":\"Misafirlerimiz Ne Diyor?\",\"subtitle\":\"\",\"body\":\"\",\"ctaText\":\"\",\"ctaUrl\":\"\",\"bgColorHex\":\"#FFFBF5\",\"textColorHex\":\"#291D16\",\"imageKey\":\"\",\"imageUrl\":\"\",\"imageFit\":\"AUTO\",\"items\":[\"Moda'daki en dengeli espresso ve müthiş atmosfer.|Selin K.\",\"Hafta sonu kahvaltısı için vazgeçilmez adresimiz.|Emre D.\"],\"visible\":true,\"orderIndex\":2},{\"id\":\"blk_3_0adfd0\",\"type\":\"CONTACT\",\"title\":\"Ziyaret Saatleri\",\"subtitle\":\"Hafta içi 07:30 – 22:00 • Hafta sonu 08:30 – 23:00\",\"body\":\"Moda Cad. No:18, Kadıköy \/ İstanbul\",\"ctaText\":\"Rezervasyon\",\"ctaUrl\":\"#iletisim\",\"bgColorHex\":\"#451A03\",\"textColorHex\":\"#FFFBF5\",\"imageKey\":\"\",\"imageUrl\":\"\",\"imageFit\":\"AUTO\",\"items\":[],\"visible\":true,\"orderIndex\":3}]"
+}
